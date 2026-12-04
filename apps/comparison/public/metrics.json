@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-03T10:48:55.001Z",
+  "generatedAt": "2026-12-04T17:31:42.568Z",
   "runs": {
     "slow": {
       "url": "https://slow-speedtest.denverheadless.com",
       "mobile": {
-        "performance": 79,
+        "performance": 81,
         "accessibility": 95,
         "bestPractices": 100,
         "seo": 92,
-        "lcp": 5528,
-        "fcp": 1749,
+        "lcp": 4998,
+        "fcp": 1788,
         "tbt": 0,
         "cls": 0,
-        "si": 2067
+        "si": 2055
       },
       "desktop": {
         "performance": 98,
         "accessibility": 96,
         "bestPractices": 100,
         "seo": 92,
-        "lcp": 1143,
-        "fcp": 542,
+        "lcp": 1158,
+        "fcp": 571,
         "tbt": 0,
         "cls": 0,
-        "si": 681
+        "si": 722
       }
     },
     "fast": {
@@ -33,22 +33,22 @@
         "accessibility": 92,
         "bestPractices": 96,
         "seo": 100,
-        "lcp": 1963,
-        "fcp": 1099,
-        "tbt": 53,
+        "lcp": 1970,
+        "fcp": 1111,
+        "tbt": 44,
         "cls": 0,
-        "si": 1302
+        "si": 1335
       },
       "desktop": {
         "performance": 99,
         "accessibility": 91,
         "bestPractices": 96,
         "seo": 100,
-        "lcp": 966,
-        "fcp": 369,
+        "lcp": 922,
+        "fcp": 376,
         "tbt": 0,
         "cls": 0,
-        "si": 593
+        "si": 609
       }
     }
   }
